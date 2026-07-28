@@ -6,7 +6,6 @@ import { Footer } from "@/components/Footer";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { CustomCursor } from "@/components/CustomCursor";
 import { LoadingScreen } from "@/components/LoadingScreen";
-import { BackgroundPhotos } from "@/components/BackgroundPhotos";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -42,11 +41,12 @@ export default function RootLayout({
       <body className={`${inter.variable} ${playfair.variable} antialiased overflow-x-hidden w-full`}>
         <LoadingScreen />
         <CustomCursor />
-        <BackgroundPhotos />
         <SmoothScroll>
           <Navbar />
-          <main className="relative z-10 w-full overflow-x-hidden">{children}</main>
-          <Footer />
+          <main className="relative w-full overflow-x-hidden">{children}</main>
+          <div className="relative z-10 bg-[#0B0B0B]/70 backdrop-blur-md">
+            <Footer />
+          </div>
         </SmoothScroll>
       </body>
     </html>

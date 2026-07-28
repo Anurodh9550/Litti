@@ -22,7 +22,7 @@ export function Footer() {
 
   return (
     <footer className="relative border-t border-golden/10">
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0B0B0B] to-[#080808]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#0B0B0B]/80" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">

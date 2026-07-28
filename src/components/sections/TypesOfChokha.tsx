@@ -38,8 +38,8 @@ export function TypesOfChokha() {
   return (
     <section className="section-padding relative overflow-hidden">
       <div className="absolute inset-0">
-        <Image src="/images/litti-dip-ghee.png" alt="" fill className="object-cover opacity-20" />
-        <div className="absolute inset-0 bg-[#0B0B0B]/70" />
+        <Image src="/images/litti-dip-ghee.png" alt="" fill className="object-cover opacity-[0.06]" />
+        <div className="absolute inset-0 bg-[#0B0B0B]/25" />
       </div>
 
       <div className="max-w-6xl mx-auto relative" ref={ref}>

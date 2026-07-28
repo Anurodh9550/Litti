@@ -56,8 +56,8 @@ export function HealthBenefits() {
   return (
     <section id="health" className="section-padding relative overflow-hidden">
       <div className="absolute inset-0">
-        <img src="/images/litti-sattu-inside-2.png" alt="" className="w-full h-full object-cover opacity-20" />
-        <div className="absolute inset-0 bg-[#0B0B0B]/70" />
+        <img src="/images/litti-sattu-inside-2.png" alt="" className="w-full h-full object-cover opacity-[0.06]" />
+        <div className="absolute inset-0 bg-[#0B0B0B]/25" />
       </div>
 
       <div className="max-w-7xl mx-auto relative" ref={ref}>

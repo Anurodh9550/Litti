@@ -109,8 +109,8 @@ export function Ingredients() {
   return (
     <section id="ingredients" className="section-padding relative overflow-hidden">
       <div className="absolute inset-0">
-        <Image src="/images/litti-ghee-pour.png" alt="" fill className="object-cover opacity-20" />
-        <div className="absolute inset-0 bg-[#0B0B0B]/70" />
+        <Image src="/images/litti-ghee-pour.png" alt="" fill className="object-cover opacity-[0.06]" />
+        <div className="absolute inset-0 bg-[#0B0B0B]/25" />
       </div>
 
       <div className="max-w-7xl mx-auto relative" ref={ref}>
